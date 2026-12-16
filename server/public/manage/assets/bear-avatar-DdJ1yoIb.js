@@ -1,0 +1,1 @@
+var e=`/manage/assets/bear-avatar-CO3sHxeD.png`;export{e as t};

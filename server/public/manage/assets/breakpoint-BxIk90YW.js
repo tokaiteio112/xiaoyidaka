@@ -1,0 +1,1 @@
+import{G as e}from"./index-B93-Zzze.js";var t=typeof window<`u`&&window.matchMedia?window.matchMedia(`(max-width: 767px)`):null,n=e(t?t.matches:!1);if(t){let e=e=>{n.value=e.matches};t.addEventListener?t.addEventListener(`change`,e):t.addListener(e)}function r(){return n}export{r as t};
